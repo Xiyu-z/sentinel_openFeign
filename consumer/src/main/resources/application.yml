@@ -1,0 +1,14 @@
+server:
+  #启动端口
+  port: 8002
+spring:
+  application:
+    #服务名称
+    name: consumer
+  cloud:
+    nacos:
+      discovery:
+        server‐addr: 127.0.0.1:8848
+feign:
+  sentinel:
+    enabled: true

@@ -1,10 +1,10 @@
-package com.xaw.provider;
+package com.xaw;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class ProviderApplicationTests {
+class ConsumerApplicationTests {
 
     @Test
     void contextLoads() {
